@@ -14,7 +14,7 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 8.7
-      - run: unzip -q "project (1).zip" -d proj
+      - run: unzip -q "Home-v3" -d proj
       - run: cd proj && gradle assembleDebug --no-daemon
       - uses: softprops/action-gh-release@v2
         with:
